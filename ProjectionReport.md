@@ -235,23 +235,7 @@ This implementation successfully demonstrates the fundamental differences betwee
 3. Both projection types serve different purposes in computer graphics applications
 4. Real-time visualization enhances understanding of 3D transformation concepts
 
-**Future Enhancements:**
-- Implementation of additional projection types (oblique, stereographic)
-- Advanced camera controls and viewing transformations
-- Integration with more complex 3D models and lighting
 
 ---
 
-## 9. REFERENCES
 
-1. Foley, J. D., van Dam, A., Feiner, S. K., & Hughes, J. F. (1995). Computer Graphics: Principles and Practice. Addison-Wesley.
-2. Hearn, D., & Baker, M. P. (2010). Computer Graphics with OpenGL. Prentice Hall.
-3. OpenGL Programming Guide: The Official Guide to Learning OpenGL. Addison-Wesley.
-4. Mathematics for 3D Game Programming and Computer Graphics, Eric Lengyel.
-
----
-
-**Laboratory Performed By:** [Your Name]  
-**Date:** [Current Date]  
-**Course:** Computer Graphics Laboratory  
-**Institution:** [Your Institution]
